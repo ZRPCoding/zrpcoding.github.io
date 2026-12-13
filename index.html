@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Bom Natal</title>
+       <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js" defer></script>
+       <link rel="stylesheet" href="mainPageZé.css"></link>
+    </head>
+
+    <body>
+        <div id="intro">
+            <h1 >Esta é a lista de prendas de Natal para o Zé</h1>
+            <a href="index_Alex.html">Estão aqui as prendas do Alex</a><br>
+            <h2>Dividida em categorias e preferencia</h2>
+        </div>
+        <div id="content">
+           <div id="buttons">
+                <button type="button" class="choice-button" id="booksButton" aria-pressed="false">Livros</button>
+                <button type="button" class="choice-button" id="boardGamesButton" aria-pressed="false">Jogos de Tabuleiro</button>
+                <button type="button" class="choice-button" id="toysButton" aria-pressed="false">Brinquedos</button>
+                <button type="button" class="choice-button" id="othersButton" aria-pressed="false">Outras cenas que quero</button>
+            </div>
+
+           
+            <div hidden id="list"></div>
+          
+            <div id="tree"></div>
+        </div>    
+        <script src="mainPageZé.js" defer></script>
+    </body>
+</html>
